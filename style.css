@@ -1,0 +1,81 @@
+@font-face {
+    font-family: 'young_serif';
+    src: url(young-serif/YoungSerif-Regular.ttf) format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+body {
+    background-color: hsl(329, 100%, 94%)
+}
+
+
+
+main {
+    background-color: white;
+    margin: auto;
+    border-radius: 30px;
+    height: 1440px;
+    width: 700px;
+    padding: 40px;
+    font-size: 16px;
+}
+
+
+
+main img {
+    height: 320px;
+    width: 700px;
+    border-radius: 15px;
+}
+
+span {
+    color: hsl(24, 5%, 18%); 
+    font-weight: bold
+}
+
+.titulos {
+    line-height: 1.5;
+}
+
+.titulos h2{
+    font-family: 'young_serif';
+    color: hsl(14, 45%, 36%);
+}
+
+.preparation {
+    padding-left: 30px;
+    line-height: 1.5;
+}
+
+.preparation h3 {
+    color: hsl(332, 51%, 32%);
+    font-family: 'young_serif';
+}
+
+.preparation li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.titulos li::marker {
+    color: hsl(14, 45%, 36%);
+}
+
+.grid-colunas{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#esquerda li {
+    list-style-type: none;
+    margin-bottom: 10px;
+}
+
+#direita li{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+    margin-bottom: 10px;
+    list-style-type: none;
+}
